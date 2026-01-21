@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gemini Gems in Glow - Staff & Learner Guide</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; background-color: #f8fafc; }
+        .gradient-staff { background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%); }
+        .gradient-student { background: linear-gradient(135deg, #0f766e 0%, #14b8a6 100%); }
+        .card-hover:hover { transform: translateY(-4px); transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <h1 class="text-4xl font-bold text-slate-900 mb-4">Gemini Gems in Glow</h1>
+            <p class="text-lg text-slate-600 max-w-2xl mx-auto">
+                Smart features are now enabled. Here is how Teachers (Staff) and Students (Learners) can use Gems and AI tools in our Workspace.
+            </p>
+        </header>
+
+        <!-- Main Comparison -->
+        <div class="grid md:grid-cols-2 gap-8 mb-12">
+            
+            <!-- Staff Section -->
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-blue-100 flex flex-col h-full">
+                <div class="gradient-staff p-8 text-white">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="bg-blue-400/30 px-4 py-1 rounded-full text-sm font-semibold tracking-wide uppercase">Teacher (Over 18)</span>
+                        <i class="fas fa-chalkboard-teacher text-3xl opacity-80"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold">The Power User</h2>
+                    <p class="mt-2 opacity-90 italic italic">Full creation and collaborative capabilities.</p>
+                </div>
+                
+                <div class="p-8 flex-grow">
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-lg mr-4"><i class="fas fa-plus text-blue-600"></i></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 leading-none">Create Custom Gems</h3>
+                                <p class="text-sm text-slate-500 mt-1">Design specialized AI assistants for lesson planning or grading.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-lg mr-4"><i class="fas fa-share-nodes text-blue-600"></i></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 leading-none">Share with Valid Users</h3>
+                                <p class="text-sm text-slate-500 mt-1">Send your Gems to colleagues or students across Glow.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-blue-100 p-2 rounded-lg mr-4"><i class="fas fa-file-export text-blue-600"></i></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 leading-none">Multi-Format Export</h3>
+                                <p class="text-sm text-slate-500 mt-1">Share Gemini content and Gems in various supported formats.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-blue-50 text-center text-xs text-blue-800 font-medium">
+                    SMART FEATURES: <span class="uppercase">Enabled</span> | GEMS SHARING: <span class="uppercase">Enabled</span>
+                </div>
+            </div>
+
+            <!-- Student Section -->
+            <div class="bg-white rounded-3xl shadow-xl overflow-hidden border border-teal-100 flex flex-col h-full">
+                <div class="gradient-student p-8 text-white">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="bg-teal-400/30 px-4 py-1 rounded-full text-sm font-semibold tracking-wide uppercase">Student (Under 18)</span>
+                        <i class="fas fa-user-graduate text-3xl opacity-80"></i>
+                    </div>
+                    <h2 class="text-3xl font-bold">The Personal Learner</h2>
+                    <p class="mt-2 opacity-90 italic">Focused on personal productivity and private study.</p>
+                </div>
+                
+                <div class="p-8 flex-grow">
+                    <ul class="space-y-6">
+                        <li class="flex items-start">
+                            <div class="bg-teal-100 p-2 rounded-lg mr-4"><i class="fas fa-plus text-teal-600"></i></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 leading-none">Create Personal Gems</h3>
+                                <p class="text-sm text-slate-500 mt-1">Build study buddies or revision aids for personal use.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-red-50 p-2 rounded-lg mr-4"><i class="fas fa-lock text-red-500"></i></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 leading-none">Private by Default</h3>
+                                <p class="text-sm text-slate-500 mt-1">Students cannot share Gems. There is no "Share" option in the UI.</p>
+                            </div>
+                        </li>
+                        <li class="flex items-start">
+                            <div class="bg-teal-100 p-2 rounded-lg mr-4"><i class="fas fa-book-open text-teal-600"></i></div>
+                            <div>
+                                <h3 class="font-bold text-slate-800 leading-none">Receive Teacher Gems</h3>
+                                <p class="text-sm text-slate-500 mt-1">Students can use Gems shared with them by staff members.</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-teal-50 text-center text-xs text-teal-800 font-medium">
+                    SMART FEATURES: <span class="uppercase">Enabled</span> | GEMS SHARING: <span class="uppercase">Disabled</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Scenario Table Summary -->
+        <div class="bg-slate-900 rounded-3xl p-8 text-white">
+            <h3 class="text-2xl font-bold mb-6 flex items-center">
+                <i class="fas fa-clipboard-check mr-3 text-yellow-400"></i>
+                At a Glance: Feature Comparison
+            </h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="border-b border-slate-700">
+                            <th class="pb-4 font-semibold text-slate-400">Functionality</th>
+                            <th class="pb-4 font-semibold text-blue-400">Staff (Teacher)</th>
+                            <th class="pb-4 font-semibold text-teal-400">Learner (Student)</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-slate-800">
+                        <tr>
+                            <td class="py-4 font-medium">Create a Gem</td>
+                            <td class="py-4 text-green-400"><i class="fas fa-check-circle mr-2"></i> Yes</td>
+                            <td class="py-4 text-green-400"><i class="fas fa-check-circle mr-2"></i> Yes</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 font-medium">Share Gem with Valid User</td>
+                            <td class="py-4 text-green-400"><i class="fas fa-check-circle mr-2"></i> Yes</td>
+                            <td class="py-4 text-red-400"><i class="fas fa-times-circle mr-2"></i> No option to share</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 font-medium">Share in Multiple Formats</td>
+                            <td class="py-4 text-green-400"><i class="fas fa-check-circle mr-2"></i> Yes</td>
+                            <td class="py-4 text-red-400"><i class="fas fa-times-circle mr-2"></i> Not available</td>
+                        </tr>
+                        <tr>
+                            <td class="py-4 font-medium">Collaborate on NotebookLM</td>
+                            <td class="py-4 text-green-400"><i class="fas fa-check-circle mr-2"></i> Yes</td>
+                            <td class="py-4 text-red-400"><i class="fas fa-times-circle mr-2"></i> View only</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Guardrails Footer -->
+        <div class="mt-12 grid md:grid-cols-3 gap-6">
+            <div class="bg-amber-50 border-l-4 border-amber-400 p-4 rounded-r-xl">
+                <h4 class="font-bold text-amber-900"><i class="fas fa-user-shield mr-2"></i>Invalid Users</h4>
+                <p class="text-sm text-amber-800 mt-1">Sharing with users outside valid permissions will trigger a "Gems not shared" system message.</p>
+            </div>
+            <div class="bg-blue-50 border-l-4 border-blue-400 p-4 rounded-r-xl">
+                <h4 class="font-bold text-blue-900"><i class="fas fa-wifi-slash mr-2"></i>Offline Use</h4>
+                <p class="text-sm text-blue-800 mt-1">Gems require an active connection. Sharing while offline will result in an error message.</p>
+            </div>
+            <div class="bg-slate-100 border-l-4 border-slate-400 p-4 rounded-r-xl">
+                <h4 class="font-bold text-slate-900"><i class="fas fa-file-circle-exclamation mr-2"></i>Large Files</h4>
+                <p class="text-sm text-slate-800 mt-1">When sharing large Gemini outputs, recipients will see success messages with file size details.</p>
+            </div>
+        </div>
+
+        <footer class="mt-16 text-center text-slate-400 text-sm">
+            <p>Glow Google Workspace Deployment Infographic | Based on Test Scenarios 001-008</p>
+        </footer>
+    </div>
+</body>
+</html>
